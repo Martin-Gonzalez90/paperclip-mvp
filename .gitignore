@@ -11,3 +11,5 @@ coverage/
 *.tsbuildinfo
 infrastructure/terraform/.terraform/
 infrastructure/terraform/*.tfstate*
+infrastructure/terraform/.terraform.lock.hcl
+infrastructure/terraform/environments/*.auto.tfvars
